@@ -1,0 +1,21 @@
+🎯 ROADMAP RECOMMANDÉE
+Phase 1 - Fondations (2-3 semaines)
+Intégration Supabase
+Authentification admin
+CRUD Clients fonctionnel
+CRUD Événements fonctionnel
+
+Phase 2 - Interactions (2 semaines)
+Formulaire de contact vitrine
+Notifications emails
+Dashboard avec graphiques
+
+Phase 3 - Avancé (3 semaines)
+Système de réservation
+Gestion des services/portfolio
+Rapports et analytics
+
+Phase 4 - Polish (1-2 semaines)
+SEO & Performance
+Tests utilisateurs
+Déploiement production
