@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes pulse-slow {
+
+    0%,
+    100% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.4;
+        transform: scale(1.1);
+    }
+}
+
+@keyframes pulse-slow-reverse {
+
+    0%,
+    100% {
+        opacity: 0.15;
+        transform: scale(1.1);
+    }
+
+    50% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+}
+
+.animate-pulse-slow {
+    animation: pulse-slow 15s ease-in-out infinite;
+}
+
+.animate-pulse-slow-reverse {
+    animation: pulse-slow-reverse 12s ease-in-out infinite;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-primary text-white hover:bg-gold-dark transition-all duration-300;
+    }
+
+    .glass {
+        background: rgba(255, 255, 255, 0.3);
+        backdrop-filter: blur(40px);
+        -webkit-backdrop-filter: blur(40px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    }
+
+    :is(.dark .glass) {
+        background: rgba(9, 9, 11, 0.2);
+        border-color: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .glass-header {
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(40px);
+        -webkit-backdrop-filter: blur(40px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 24px;
+        box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    }
+
+    :is(.dark .glass-header) {
+        background: rgba(0, 0, 0, 0.3);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .premium-gradient {
+        @apply bg-gradient-to-br from-primary to-gold-dark text-white;
+    }
+
+    .premium-shadow {
+        box-shadow: 0 32px 64px -12px rgba(0, 0, 0, 0.15);
+    }
+
+    :is(.dark .premium-shadow) {
+        box-shadow: 0 48px 96px -12px rgba(0, 0, 0, 0.7);
+    }
+}

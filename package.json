@@ -1,27 +1,41 @@
 {
-    "name": "sublimer-monorepo",
-    "version": "1.0.0",
-    "private": true,
-    "scripts": {
-        "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
-        "dev:server": "cd server && npm run dev",
-        "dev:client": "cd stitch_app && npm run dev",
-        "build": "npm run build:client",
-        "build:client": "cd stitch_app && npm run build",
-        "install:all": "npm install && cd server && npm install && cd ../stitch_app && npm install"
-    },
-    "dependencies": {
-        "bcryptjs": "^2.4.3",
-        "cloudinary": "^2.9.0",
-        "cors": "^2.8.5",
-        "dotenv": "^16.4.1",
-        "express": "^4.18.2",
-        "jsonwebtoken": "^9.0.2",
-        "nodemailer": "^6.10.1",
-        "pg": "^8.18.0",
-        "zod": "^3.22.4"
-    },
-    "devDependencies": {
-        "concurrently": "^9.2.1"
-    }
+  "name": "stitch_app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@tanstack/react-query": "^5.17.19",
+    "axios": "^1.6.5",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.3.1",
+    "framer-motion": "^12.33.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.49.3",
+    "react-hot-toast": "^2.4.1",
+    "react-router-dom": "^7.13.0",
+    "recharts": "^3.7.0",
+    "tailwind-merge": "^3.4.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.1",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.6",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "vite": "^7.3.1"
+  }
 }
